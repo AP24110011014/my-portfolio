@@ -14,16 +14,11 @@
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <style>
-        /* Highlighted contact email */
         .email-display {
             max-width: 590px;
             margin: 38px auto 0;
             padding: 25px;
-            background: linear-gradient(
-                135deg,
-                rgba(183, 162, 255, .16),
-                rgba(40, 36, 66, .85)
-            );
+            background: linear-gradient(135deg, rgba(183, 162, 255, .16), rgba(40, 36, 66, .85));
             border: 1px solid rgba(183, 162, 255, .65);
             border-radius: 16px;
             box-shadow: 0 0 30px rgba(183, 162, 255, .13);
@@ -72,6 +67,29 @@
             min-height: 18px;
         }
 
+        /* SG logo */
+        .logo.brand-logo-link {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 58px;
+            height: 58px;
+            padding: 0;
+            flex-shrink: 0;
+        }
+
+        .brand-logo {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+
+        .footer .logo.brand-logo-link {
+            width: 48px;
+            height: 48px;
+        }
+
         @media (max-width: 600px) {
             .email-display {
                 padding: 20px 14px;
@@ -79,6 +97,11 @@
 
             .email-copy-row {
                 flex-direction: column;
+            }
+
+            .logo.brand-logo-link {
+                width: 48px;
+                height: 48px;
             }
         }
     </style>
@@ -88,7 +111,10 @@
 <div class="scroll-progress" id="scrollProgress"></div>
 
 <header class="navbar">
-    <a href="#home" class="logo" aria-label="Grandhi Saketh home">S<span>.</span></a>
+    <a href="#home" class="logo brand-logo-link" aria-label="Grandhi Saketh home">
+        <img src="assets/sg-logo.png" alt="SG Logo" class="brand-logo">
+    </a>
+
     <nav class="nav-links" aria-label="Main navigation">
         <a href="#home">Home</a>
         <a href="#about">About</a>
@@ -98,6 +124,7 @@
         <a href="#certifications">Certifications</a>
         <a href="#contact">Contact</a>
     </nav>
+
     <a href="#contact" class="nav-contact">Let's Talk ↗</a>
     <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
 </header>
@@ -135,7 +162,7 @@
         <div class="hero-visual">
             <div class="photo-decoration"></div>
             <div class="photo-frame">
-                <img src="assets/profile.png" alt="Portrait of Grandhi Saketh">
+                <img src="assets/profile.png" alt="Portrait of Grandhi Saketh"
                      onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                 <div class="photo-fallback">ADD YOUR PHOTO</div>
             </div>
@@ -169,7 +196,6 @@
             <p class="about-lead">I'm Grandhi Saketh, a Computer Science and Engineering undergraduate specializing in AI & Machine Learning at SRM Institute of Science and Technology, Andhra Pradesh.</p>
             <p>My interests include software development, artificial intelligence, machine learning and computer vision. I have academic project experience in backend development, relational databases, data structures and web applications.</p>
             <p>Alongside software projects, I am conducting faculty-guided research on federated learning and YOLO-based retinal disease detection. I enjoy strengthening my problem-solving skills and learning technologies by building practical applications.</p>
-
             <div class="about-details">
                 <div><span>DEGREE</span><strong>B.Tech CSE (AI & ML)</strong></div>
                 <div><span>INSTITUTION</span><strong>SRM University AP</strong></div>
@@ -336,18 +362,15 @@
 
         <div class="email-display">
             <p class="email-label">DROP ME AN EMAIL</p>
-
             <div class="email-copy-row">
                 <a href="mailto:grandhisaketh123@gmail.com" class="email-address">
                     grandhisaketh123@gmail.com
                 </a>
-
                 <button type="button" class="button button-dark"
                         id="copyEmailButton" onclick="copyEmailAddress()">
                     Copy Email
                 </button>
             </div>
-
             <p id="copyMessage" class="copy-message" aria-live="polite"></p>
         </div>
 
@@ -361,7 +384,9 @@
 </main>
 
 <footer class="footer">
-    <a href="#home" class="logo">S<span>.</span></a>
+    <a href="#home" class="logo brand-logo-link" aria-label="Back to home">
+        <img src="assets/sg-logo.png" alt="SG Logo" class="brand-logo">
+    </a>
     <p>© 2026 Grandhi Saketh. Designed & developed with care.</p>
     <a href="#home">Back to top ↑</a>
 </footer>
