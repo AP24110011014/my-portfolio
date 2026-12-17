@@ -1,0 +1,394 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Grandhi Saketh — Computer Science and Engineering undergraduate specializing in AI and Machine Learning at SRM University AP.">
+    <meta name="theme-color" content="#101222">
+    <title>Grandhi Saketh | Portfolio</title>
+
+    <link rel="stylesheet" href="./style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* Highlighted contact email */
+        .email-display {
+            max-width: 590px;
+            margin: 38px auto 0;
+            padding: 25px;
+            background: linear-gradient(
+                135deg,
+                rgba(183, 162, 255, .16),
+                rgba(40, 36, 66, .85)
+            );
+            border: 1px solid rgba(183, 162, 255, .65);
+            border-radius: 16px;
+            box-shadow: 0 0 30px rgba(183, 162, 255, .13);
+        }
+
+        .email-label {
+            color: #b7a2ff;
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 2.5px;
+            margin-bottom: 13px;
+        }
+
+        .email-copy-row {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .email-address {
+            color: #cbbaff;
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: clamp(17px, 3vw, 24px);
+            font-weight: 700;
+            overflow-wrap: anywhere;
+            text-shadow: 0 0 18px rgba(183, 162, 255, .3);
+            transition: .3s ease;
+        }
+
+        .email-address:hover {
+            color: #ffffff;
+            text-shadow: 0 0 20px rgba(183, 162, 255, .7);
+        }
+
+        .email-copy-row .button {
+            cursor: pointer;
+            border-radius: 7px;
+        }
+
+        .copy-message {
+            color: #a8e6bd;
+            font-size: 12px;
+            margin-top: 12px;
+            min-height: 18px;
+        }
+
+        @media (max-width: 600px) {
+            .email-display {
+                padding: 20px 14px;
+            }
+
+            .email-copy-row {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<header class="navbar">
+    <a href="#home" class="logo" aria-label="Grandhi Saketh home">S<span>.</span></a>
+    <nav class="nav-links" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#journey">Journey</a>
+        <a href="#projects">Projects</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <a href="#contact" class="nav-contact">Let's Talk ↗</a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+</header>
+
+<main>
+<section id="home" class="hero">
+    <div class="hero-top">
+        <span class="availability"><span class="status-dot"></span> OPEN TO INTERNSHIP OPPORTUNITIES</span>
+        <span class="hero-location">INDIA · B.TECH 2028</span>
+    </div>
+
+    <div class="hero-main">
+        <div class="hero-text">
+            <p class="eyebrow">HELLO, I'M</p>
+            <h1>Grandhi<br><span>Saketh.</span></h1>
+            <h2 class="hero-subtitle">Computer Science & Engineering <span class="accent-text">/</span>
+                <span class="changing-role" id="changingRole">AI & ML Enthusiast</span>
+            </h2>
+            <p class="hero-description">
+                An AI & Machine Learning undergraduate interested in software engineering,
+                intelligent applications and computer vision. I enjoy solving problems,
+                exploring new technologies and building practical software.
+            </p>
+            <div class="hero-actions">
+                <a href="#projects" class="button button-dark">Explore My Work ↗</a>
+                <a href="assets/resume.pdf" class="button button-light" target="_blank" rel="noopener">View Resume ↗</a>
+            </div>
+            <div class="hero-socials">
+                <a href="https://linkedin.com/in/saketh-grandhi-227b4833a" target="_blank" rel="noopener">LinkedIn ↗</a>
+                <a href="https://github.com/AP24110011014" target="_blank" rel="noopener">GitHub ↗</a>
+                <a href="https://leetcode.com/u/AP24110011014/" target="_blank" rel="noopener">LeetCode ↗</a>
+            </div>
+        </div>
+
+        <div class="hero-visual">
+            <div class="photo-decoration"></div>
+            <div class="photo-frame">
+                <img src="assets/profile.png" alt="Portrait of Grandhi Saketh">
+                     onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="photo-fallback">ADD YOUR PHOTO</div>
+            </div>
+            <div class="floating-note"><span>✳</span> Always learning. Always building.</div>
+            <div class="orbit-label">CURIOUS MIND · TECHNICAL THINKER</div>
+        </div>
+    </div>
+
+    <div class="hero-bottom">
+        <span>SCROLL TO EXPLORE ↓</span>
+        <span>DESIGNING · DEVELOPING · LEARNING</span>
+    </div>
+</section>
+
+<div class="marquee" aria-label="Areas of interest">
+    <div class="marquee-track">
+        <span>ARTIFICIAL INTELLIGENCE ✳</span><span>MACHINE LEARNING ✳</span>
+        <span>SOFTWARE DEVELOPMENT ✳</span><span>COMPUTER VISION ✳</span>
+        <span>ARTIFICIAL INTELLIGENCE ✳</span><span>MACHINE LEARNING ✳</span>
+    </div>
+</div>
+
+<section id="about" class="section about-section">
+    <div class="section-label"><span>01 / ABOUT ME</span><span>A LITTLE INTRODUCTION</span></div>
+    <div class="about-layout">
+        <div class="about-heading">
+            <p class="eyebrow">WHO I AM</p>
+            <h2>Learning.<br>Exploring.<br><span>Creating.</span></h2>
+        </div>
+        <div class="about-content">
+            <p class="about-lead">I'm Grandhi Saketh, a Computer Science and Engineering undergraduate specializing in AI & Machine Learning at SRM Institute of Science and Technology, Andhra Pradesh.</p>
+            <p>My interests include software development, artificial intelligence, machine learning and computer vision. I have academic project experience in backend development, relational databases, data structures and web applications.</p>
+            <p>Alongside software projects, I am conducting faculty-guided research on federated learning and YOLO-based retinal disease detection. I enjoy strengthening my problem-solving skills and learning technologies by building practical applications.</p>
+
+            <div class="about-details">
+                <div><span>DEGREE</span><strong>B.Tech CSE (AI & ML)</strong></div>
+                <div><span>INSTITUTION</span><strong>SRM University AP</strong></div>
+                <div><span>GRADUATION</span><strong>2028 (Expected)</strong></div>
+                <div><span>CGPA</span><strong>8.49 / 10</strong></div>
+                <div><span>JUNIOR COLLEGE</span><strong>Tirumala Junior College · 95.7%</strong></div>
+                <div><span>SCHOOL</span><strong>Tirumala Educational Institutions · 90%</strong></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="skills" class="section skills-section">
+    <div class="section-label"><span>02 / MY TOOLKIT</span><span>TECHNICAL SKILLS</span></div>
+    <div class="section-heading">
+        <p class="eyebrow">WHAT I WORK WITH</p>
+        <h2>Tools of my <span>trade.</span></h2>
+        <p>Technologies and concepts from my academic and project experience.</p>
+    </div>
+    <div class="skills-grid">
+        <article class="skill-card"><span class="skill-number">01</span><div class="skill-icon">⌘</div><h3>Programming</h3><p>C · C++ · Python</p><span class="card-arrow">↗</span></article>
+        <article class="skill-card"><span class="skill-number">02</span><div class="skill-icon">✳</div><h3>Core Computer Science</h3><p>Data Structures · OOP · Operating Systems · DBMS · Algorithms & Complexity</p><span class="card-arrow">↗</span></article>
+        <article class="skill-card"><span class="skill-number">03</span><div class="skill-icon">⌨</div><h3>Backend & Databases</h3><p>Flask · MySQL · MongoDB · SQL · CRUD · Database Transactions</p><span class="card-arrow">↗</span></article>
+        <article class="skill-card"><span class="skill-number">04</span><div class="skill-icon">◇</div><h3>Web Development</h3><p>HTML · CSS · React.js · API Integration & Testing</p><span class="card-arrow">↗</span></article>
+        <article class="skill-card"><span class="skill-number">05</span><div class="skill-icon">⚙</div><h3>AI & Machine Learning</h3><p>Federated Learning · YOLO-based Object Detection</p><span class="card-arrow">↗</span></article>
+        <article class="skill-card"><span class="skill-number">06</span><div class="skill-icon">⌘</div><h3>Developer Tools</h3><p>Git · GitHub · Google Colab · Jupyter Notebook · VS Code</p><span class="card-arrow">↗</span></article>
+    </div>
+</section>
+
+<section id="journey" class="section journey-section">
+    <div class="section-label"><span>03 / MY JOURNEY</span><span>EDUCATION & RESEARCH</span></div>
+    <div class="section-heading">
+        <p class="eyebrow">THE PATH SO FAR</p>
+        <h2>My learning <span>journey.</span></h2>
+    </div>
+    <div class="timeline">
+        <article class="timeline-item">
+            <span class="timeline-date">2024 – 2028</span>
+            <div class="timeline-content">
+                <span class="timeline-category">UNDERGRADUATE EDUCATION</span>
+                <h3>B.Tech — Computer Science and Engineering (AI & ML)</h3>
+                <p>SRM Institute of Science and Technology, Andhra Pradesh</p>
+                <p>CGPA: <strong>8.49 / 10</strong> (up to 4th semester).</p>
+            </div>
+        </article>
+        <article class="timeline-item">
+            <span class="timeline-date">2021 – 2023</span>
+            <div class="timeline-content">
+                <span class="timeline-category">INTERMEDIATE EDUCATION</span>
+                <h3>Tirumala Junior College</h3>
+                <p>Percentage: 95.7%</p>
+            </div>
+        </article>
+        <article class="timeline-item">
+            <span class="timeline-date">2020 – 2021</span>
+            <div class="timeline-content">
+                <span class="timeline-category">SCHOOL EDUCATION</span>
+                <h3>Tirumala Educational Institutions</h3>
+                <p>Percentage: 90%</p>
+            </div>
+        </article>
+        <article class="timeline-item">
+            <span class="timeline-date">ONGOING</span>
+            <div class="timeline-content">
+                <span class="timeline-category">FACULTY-GUIDED RESEARCH · SRM UNIVERSITY AP</span>
+                <h3>Federated Learning Framework for Retinal Disease Detection using Enhanced YOLO Model</h3>
+                <p>Conducting AI/ML research on retinal disease detection using medical image datasets. Developing a federated learning framework for privacy-preserving, decentralized model training using an enhanced YOLO-based architecture.</p>
+                <p>Work includes literature review, experimentation and result analysis, with a focus on model accuracy, scalability and data security.</p>
+                <div class="mini-tags"><span>Python</span><span>Federated Learning</span><span>YOLO</span><span>Medical Image Analysis</span></div>
+            </div>
+        </article>
+    </div>
+</section>
+
+<section id="projects" class="section projects-section">
+    <div class="section-label"><span>04 / SELECTED WORK</span><span>SOFTWARE PROJECTS</span></div>
+    <div class="section-heading">
+        <p class="eyebrow">THINGS I'VE BUILT</p>
+        <h2>Ideas into <span>projects.</span></h2>
+        <p>Academic and technical projects from my software development experience.</p>
+    </div>
+    <div class="projects-grid">
+        <article class="project-card">
+            <div class="project-top"><span>01 / FULL-STACK APPLICATION</span><span class="project-icon">↗</span></div>
+            <div class="project-art art-two"><span>PETPAGLUS</span><div class="art-orbit"></div></div>
+            <h3>PETPAGLUS — Pet Adoption Management System</h3>
+            <p>Developed a full-stack pet adoption application with pet registration, adoption processing, availability tracking and adoption history.</p>
+            <p>Designed a six-table relational MySQL database and used SQL queries and JOINs to retrieve adoption, shelter, staff and vaccination information. Implemented transaction handling with commit and rollback mechanisms.</p>
+            <div class="mini-tags"><span>Python</span><span>Flask</span><span>MySQL</span><span>HTML</span><span>CSS</span></div>
+        </article>
+        <article class="project-card">
+            <div class="project-top"><span>02 / SYSTEMS PROGRAMMING</span><span class="project-icon">↗</span></div>
+            <div class="project-art art-three"><span>TOKEN SYSTEM</span><div class="art-orbit"></div></div>
+            <h3>Bank Token Management System</h3>
+            <p>Developed a token-management application with role-based login for admin, staff and users. Implemented linked-list-based token handling, CRUD operations and dynamic memory allocation.</p>
+            <div class="mini-tags"><span>C</span><span>Linked Lists</span><span>CRUD</span><span>Dynamic Memory</span></div>
+            <div class="project-links"><a href="https://github.com/AP24110011014/CCC-simulation-AP24110011014" target="_blank" rel="noopener">View GitHub Repository ↗</a></div>
+        </article>
+        <article class="project-card">
+            <div class="project-top"><span>03 / FRONTEND DEVELOPMENT</span><span class="project-icon">↗</span></div>
+            <div class="project-art art-one"><span>CAREER PATH</span><div class="art-orbit"></div></div>
+            <h3>Digital Career Guidance Platform</h3>
+            <p>Built a responsive frontend with interactive Quiz and Results pages. Worked on cross-browser compatibility, UI responsiveness and API testing for reliable data handling.</p>
+            <div class="mini-tags"><span>React.js</span><span>API Testing</span><span>Responsive UI</span></div>
+        </article>
+        <article class="project-card">
+            <div class="project-top"><span>04 / WEB APPLICATION</span><span class="project-icon">↗</span></div>
+            <div class="project-art art-four"><span>STUDY HUB</span><div class="art-orbit"></div></div>
+            <h3>Note Sharing Application</h3>
+            <p>Created a web application for students to upload and access study materials, with file handling and organized content for easier access to shared learning resources.</p>
+            <div class="mini-tags"><span>Python</span><span>Web Application</span><span>File Handling</span></div>
+        </article>
+    </div>
+</section>
+
+<section id="certifications" class="section achievements-section">
+    <div class="section-label"><span>05 / MILESTONES</span><span>CERTIFICATIONS & ACHIEVEMENTS</span></div>
+    <div class="section-heading">
+        <p class="eyebrow">GROWTH & DEVELOPMENT</p>
+        <h2>Learning with <span>proof.</span></h2>
+        <p>Professional credentials, course completion and problem-solving milestones.</p>
+    </div>
+
+    <div class="certification-grid">
+        <article class="certification-card">
+            <div class="certificate-mark mongodb-mark">MDB</div>
+            <p class="certificate-type">PROFESSIONAL CERTIFICATION</p>
+            <h3>MongoDB Certified Associate Developer</h3>
+            <p>MongoDB, Inc. · Issued April 26, 2026</p>
+            <p class="certificate-id">Credential ID: MDBl4aan79jr1</p>
+            <a class="certificate-link" href="assets/mongodb-certificate.pdf" target="_blank" rel="noopener">View Certificate ↗</a>
+        </article>
+        <article class="certification-card">
+            <div class="certificate-mark amazon-mark">a</div>
+            <p class="certificate-type">COURSE CERTIFICATE</p>
+            <h3>Programming with Java</h3>
+            <p>Authorized by Amazon · Coursera · November 9, 2026</p>
+            <a class="certificate-link" href="assets/programming-with-java-certificate.pdf" target="_blank" rel="noopener">View Certificate ↗</a>
+            <a class="certificate-verify" href="https://coursera.org/verify/N56IDQGO20XI" target="_blank" rel="noopener">Verify on Coursera ↗</a>
+        </article>
+        <article class="certification-card">
+            <div class="certificate-mark redhat-mark">RH</div>
+            <p class="certificate-type">CERTIFICATE OF ATTENDANCE</p>
+            <h3>Red Hat System Administration I (RH124 – RHA), Version 10</h3>
+            <p>Red Hat · August 28, 2026 · 40 credit hours</p>
+            <a class="certificate-link" href="assets/red-hat-rh124-certificate.pdf" target="_blank" rel="noopener">View Certificate ↗</a>
+            <a class="certificate-verify" href="https://www.credly.com/badges/807362c9-9164-4964-99bc-353f26c63e9c" target="_blank" rel="noopener">Verify on Credly ↗</a>
+        </article>
+    </div>
+
+    <div class="achievement-box">
+        <p class="eyebrow">PROBLEM SOLVING</p>
+        <h3>200+ problems solved on LeetCode</h3>
+        <p>Consistent practice in programming and problem solving.</p>
+        <a class="certificate-link" href="https://leetcode.com/u/AP24110011014/" target="_blank" rel="noopener">View LeetCode Profile ↗</a>
+    </div>
+</section>
+
+<section id="contact" class="section contact-section">
+    <div class="contact-content">
+        <p class="eyebrow">HAVE AN OPPORTUNITY?</p>
+        <h2>Let's build<br>something <span>great.</span></h2>
+        <p>Interested in connecting, collaborating or discussing internship opportunities? I'd love to hear from you.</p>
+
+        <div class="email-display">
+            <p class="email-label">DROP ME AN EMAIL</p>
+
+            <div class="email-copy-row">
+                <a href="mailto:grandhisaketh123@gmail.com" class="email-address">
+                    grandhisaketh123@gmail.com
+                </a>
+
+                <button type="button" class="button button-dark"
+                        id="copyEmailButton" onclick="copyEmailAddress()">
+                    Copy Email
+                </button>
+            </div>
+
+            <p id="copyMessage" class="copy-message" aria-live="polite"></p>
+        </div>
+
+        <div class="contact-socials">
+            <a href="https://linkedin.com/in/saketh-grandhi-227b4833a" target="_blank" rel="noopener">LinkedIn ↗</a>
+            <a href="https://github.com/AP24110011014" target="_blank" rel="noopener">GitHub ↗</a>
+            <a href="https://leetcode.com/u/AP24110011014/" target="_blank" rel="noopener">LeetCode ↗</a>
+        </div>
+    </div>
+</section>
+</main>
+
+<footer class="footer">
+    <a href="#home" class="logo">S<span>.</span></a>
+    <p>© 2026 Grandhi Saketh. Designed & developed with care.</p>
+    <a href="#home">Back to top ↑</a>
+</footer>
+
+<button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+
+<script>
+async function copyEmailAddress() {
+    const email = "grandhisaketh123@gmail.com";
+    const button = document.getElementById("copyEmailButton");
+    const message = document.getElementById("copyMessage");
+
+    try {
+        await navigator.clipboard.writeText(email);
+        button.textContent = "Copied ✓";
+        message.textContent = "Email address copied successfully!";
+    } catch (error) {
+        message.textContent = "Please select and copy the email address above.";
+    }
+
+    setTimeout(() => {
+        button.textContent = "Copy Email";
+        message.textContent = "";
+    }, 2500);
+}
+</script>
+
+<script src="./script.js"></script>
+</body>
+</html>
